@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная | SmartCloud</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="content">
+        <!-- НАВИГАЦИЯ -->
+        <div class="nav glass">
+            <div class="profile">
+                <img src="" alt="">
+                <p>danila@gmail.com</p>
+            </div>
+            <div class="navbar">
+                <a class="active-nav-elem glass shadow" href="#">
+                    <img src="icons/user.png" alt="" width="" class="nav-elem-icon">
+                    <h2 class="nav-elem-text">Мое облако</h2>
+                </a>
+                <a class="nav-elem" href="files.html">
+                    <img src="icons/folder.png" alt="" width="" class="nav-elem-icon">
+                    <h2 class="nav-elem-text">Файлы</h2>
+                </a>
+                <a class="nav-elem" href="">
+                    <img src="icons/users.png" alt="" width="" class="nav-elem-icon">
+                    <h2 class="nav-elem-text">Общие папки</h2>
+                </a>
+                <a class="nav-elem" href="favourite.html">
+                    <img src="icons/star.png" alt="" width="" class="nav-elem-icon">
+                    <h2 class="nav-elem-text">Избранное</h2>
+                </a>
+            </div>
+            <div class="settings-exit">
+                <a class="nav-elem" href="settings.html">
+                    <img src="icons/settings.png" alt="" width="" class="nav-elem-icon">
+                    <h2 class="nav-elem-text">Настройки</h2>
+                </a>
+                <div class="nav-elem logout" id="logout-button">
+                    <img src="icons/logout-red.png" alt="" width="" class="nav-elem-icon">
+                    <h2 class="nav-elem-text">Выйти</h2>
+                </div>
+            </div>
+        </div>
+        <!-- ГЛАВНАЯ -->
+        <div class="main-wrap">
+            <div class="main glas direction-column">
+                <div class="search-bar glass shadow">
+                    <img src="icons/search.png" alt="" class="search-icon">
+                    <input type="text" name="" id="search-input" class="">
+                    <div class="ai-search-button">Найти с ИИ</div>
+                </div>
+                <!-- КАТЕГОРИИ -->
+                <div class="categories-wrap main-gap">
+                    <h1 class="h1-text">Категории</h1>
+                    <div class="categories-buttons-wrap">
+                        <a href="photos.html" class="category-button glass purple shadow">
+                            <img src="icons/category-icon-photo.png" alt="" class="category-button-icon">
+                            <h2 class="category-button-title">Фото</h2>
+                            <p class="category-button-info">273 фото</p>
+                        </a>
+                        <a href="documents.html" class="category-button glass green shadow">
+                            <img src="icons/category-icon-doc.png" alt="" class="category-button-icon">
+                            <h2 class="category-button-title">Документы</h2>
+                            <p class="category-button-info">273 документа</p>
+                        </a>
+                        <a href="videos.html" class="category-button glass red shadow">
+                            <img src="icons/category-icon-video.png" alt="" class="category-button-icon">
+                            <h2 class="category-button-title">Видео</h2>
+                            <p class="category-button-info">273 видео</p>
+                        </a>
+                        <a href="audios.html" class="category-button glass blue shadow">
+                            <img src="icons/category-icon-audio.png" alt="" class="category-button-icon">
+                            <h2 class="category-button-title">Аудио</h2>
+                            <p class="category-button-info">273 аудио</p>
+                        </a>
+                    </div>
+                </div>
+                <!-- ПАПКИ -->
+                <div class="folders-wrap main-gap">
+                    <h1 class="h1-text">Группы файлов</h1>
+                    <div class="folders-buttons-wrap glass shadow">
+                        <div class="folder-button shadow">
+                            <h2 class="folder-button-title">Учеба</h2>
+                            <p class="folder-button-info"><b>31 файл</b></p>
+                            <p>17.09.2024</p>
+                        </div>
+                        <div class="folder-button shadow">
+                            <h2 class="folder-button-title">Учеба</h2>
+                            <p class="folder-button-info"><b>31 файл</b></p>
+                            <p>17.09.2024</p>
+                        </div>
+                        <div class="folder-button shadow">
+                            <h2 class="folder-button-title">Учеба</h2>
+                            <p class="folder-button-info"><b>31 файл</b></p>
+                            <p>17.09.2024</p>
+                        </div>
+                        <div class="folder-button shadow">
+                            <h2 class="folder-button-title">Учеба</h2>
+                            <p class="folder-button-info"><b>31 файл</b></p>
+                            <p>17.09.2024</p>
+                        </div>
+                        <div class="folder-button shadow">
+                            <h2 class="folder-button-title">Учеба</h2>
+                            <p class="folder-button-info"><b>31 файл</b></p>
+                            <p>17.09.2024</p>
+                        </div>
+                        <div class="folder-button shadow">
+                            <h2 class="folder-button-title">Учеба</h2>
+                            <p class="folder-button-info"><b>31 файл</b></p>
+                            <p>17.09.2024</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- ПОСЛЕДНИЕ ФАЙЛЫ -->
+                <div class="last-files-wrap main-gap">
+                    <h1 class="h1-text">Последние файлы</h1>
+                    <div class="last-files-items-wrap">
+                        <div class="last-files-elems-wrap glass shadow">
+
+                            <div class="last-files-elem glass">
+                                <h3>Анапа</h3>
+                                <div class="last-files-ext">
+                                    <p>DOCX</p>
+                                    <p>11.02.2026</p>
+                                    <img src="icons/delete-red.png" alt="" class="delete-icon">
+                                    <img src="icons/pencil.png" alt="" class="pencil-icon">
+                                </div>
+
+                            </div>
+                            <div class="last-files-elem glass">
+                                <h3>Анапа</h3>
+                                <div class="last-files-ext">
+                                    <p>DOCX</p>
+                                    <p>11.02.2026</p>
+                                    <img src="icons/delete-red.png" alt="" class="delete-icon">
+                                    <img src="icons/pencil.png" alt="" class="pencil-icon">
+                                </div>
+
+                            </div>
+                            <div class="last-files-elem glass">
+                                <h3>Анапа</h3>
+                                <div class="last-files-ext">
+                                    <p>DOCX</p>
+                                    <p>11.02.2026</p>
+                                    <img src="icons/delete-red.png" alt="" class="delete-icon">
+                                    <img src="icons/pencil.png" alt="" class="pencil-icon">
+                                </div>
+
+                            </div>
+                            <div class="last-files-elem glass">
+                                <h3>Анапа</h3>
+                                <div class="last-files-ext">
+                                    <p>DOCX</p>
+                                    <p>11.02.2026</p>
+                                    <img src="icons/delete-red.png" alt="" class="delete-icon">
+                                    <img src="icons/pencil.png" alt="" class="pencil-icon">
+                                </div>
+
+                            </div>
+                            <div class="last-files-elem glass">
+                                <h3>Анапа</h3>
+                                <div class="last-files-ext">
+                                    <p>DOCX</p>
+                                    <p>11.02.2026</p>
+                                    <img src="icons/delete-red.png" alt="" class="delete-icon">
+                                    <img src="icons/pencil.png" alt="" class="pencil-icon">
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <div class="last-files-scroll glass">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- БОКОВАЯ ПАНЕЛЬ -->
+            <div class="right-bar glass shadow">
+                <div class="download-file">
+                    <img src="icons/download.png" alt="" class="download-file-icon">
+                    <h2 class="download-file-text">Загрузить новые файлы</h2>
+                </div>
+                <div class="gb-info">
+                    <h3 class="gb-info-title">Ваше хранилище</h3>
+                    <p class="gb-info-sub">Ваша подписка: <b class="green-text">Базовая</b></p>
+                    <p class="gb-info-text">Доступно <b>25ГБ</b> из <b>100ГБ</b></p>
+                    <div class="gb-info-bar">
+                        <div class="total"></div>
+                        <div class="used"></div>
+                    </div>
+                    <p class="gb-info-offer">Вы можете <a href="offer.html" class="gb-info-a"><u>увелиить размер
+                                хранилища</u></a></p>
+                </div>
+                <div class="common-folders"></div>
+            </div>
+        </div>
+    </div>
+    
+  
+    <!-- ------------------------------------------------------------ -->
+    <div id="logout-modal">
+        <div class="inner glass shadow">
+            <p>Вы точно хотите выйти из аккаунта?</p>
+            <div class="buttons">
+                <div class="btn no" id="continue-button">Продолжить</div>
+                <div class="btn yes">Выйти</div>
+            </div>
+        </div>
+    </div>
+    <div class="a glass shadow">
+
+    </div>
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>
